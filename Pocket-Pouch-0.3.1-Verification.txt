@@ -1,0 +1,8 @@
+FM-1_65103100, 616816 bytes, valid loader and header/entry CRC.
+flash.bin 602112 bytes CRC OK
+ota.bin 13660 bytes CRC OK
+Source ZIP exact application, engine, configuration and test files verified.
+Native compile, 64 Koala labels/destination order, all original MIDI and synthesizer regressions passed. DSP engine byte-identical to 0.3. Physical test pending.
+SHA256 b2b24848fd951da8597f6dce2b5461e5eebe43b15bdcb9205902c42ba4e56666
+
+Hardware update 2026-12-30: normal MIDI updater installed 0.3.1, rebooted; exact identity FM-1_65103100 and bidirectional MIDI HELLO verified. 0.3 previously tested in Koala; 0.3.1 pad/phone-flasher retest, audio and stock round-trip remain pending.

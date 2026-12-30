@@ -1,0 +1,18 @@
+name = "pocket-pouch-synth"
+title = "Pocket Pouch"
+id_prefix = "FM-1_651031"
+usb_product = "Pocket Pouch FM-1"
+usb_manufacturer = "SonicAirPollution"
+usb_serial = true
+usb_audio_in = true
+usb_audio_out = false
+ble = false
+cpu2 = false
+licence = "MPL-2.0"
+author = "SonicAirPollution"
+tagline = "Koala companion synth"
+description = "Independent USB MIDI controller with pad banks, performance macros and local step sequencing and independent wave-blend synthesizer."
+tags = ["midi","controller","sequencer"]
+credits = "fm1-base by Charles Vestal, felucca-bsp by Leo Kuroshita and contributors. SonicAirPollution - Polka. Not affiliated with Koala Sampler."
+
+

@@ -1,0 +1,9 @@
+PASS all 64 top-left Koala labels and reversible destination ordering
+PASS synth patch 0 poly/mono, bounded render, complete release
+PASS synth patch 1 poly/mono, bounded render, complete release
+PASS synth patch 2 poly/mono, bounded render, complete release
+PASS synth patch 3 poly/mono, bounded render, complete release
+PASS synth patch 4 poly/mono, bounded render, complete release
+PASS synth patch 5 poly/mono, bounded render, complete release
+PASS synth receive channel filtering, local keyboard, all six original patches, 8 voices, mono last-note priority, envelope release, pages and patch saving
+PASS 64 pads, bank-safe release, absolute CC macros, transport learn, local step timing and note-off, saved channel and pattern, 24 PPQN, chromatic key release, reconnect and silent audio
