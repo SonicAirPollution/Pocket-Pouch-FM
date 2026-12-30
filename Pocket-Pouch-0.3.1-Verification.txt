@@ -6,3 +6,5 @@ Native compile, 64 Koala labels/destination order, all original MIDI and synthes
 SHA256 b2b24848fd951da8597f6dce2b5461e5eebe43b15bdcb9205902c42ba4e56666
 
 Hardware update 2026-12-30: normal MIDI updater installed 0.3.1, rebooted; exact identity FM-1_65103100 and bidirectional MIDI HELLO verified. 0.3 previously tested in Koala; 0.3.1 pad/phone-flasher retest, audio and stock round-trip remain pending.
+
+Hardware confirmation 2026-12-30 17:42 CET: Rob confirmed Android flasher recognition and the requested stock V15 -> Pocket Pouch 0.3.1 -> known-good firmware round trip checked out. No untested 0.5 or Buddy build published.
