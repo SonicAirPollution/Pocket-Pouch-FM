@@ -3,14 +3,14 @@
   "author": "SonicAirPollution",
   "what": "Independent Koala Sampler USB MIDI companion with 64 pads, eight-track sequencer, performance macros and original eight-voice synth. Experimental beta.",
   "kinds": [
-    "controller",
-    "synth"
+    "synth",
+    "groove"
   ],
   "devices": [
     "m-vave-fm-1"
   ],
   "sounds": "none",
-  "image": "Pocket-Pouch-0.3.1-preview.png",
+  "image": "Pocket-Pouch-Card.png",
   "color": "#ff7484",
   "cheat": "https://github.com/SonicAirPollution/Pocket-Pouch-FM/blob/main/USER-GUIDE.md"
 }
